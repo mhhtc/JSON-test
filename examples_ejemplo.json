@@ -1,0 +1,41 @@
+{
+  "project": "JSON-test",
+  "version": "1.0.0",
+  "description": "Ejemplo de archivo JSON con distintos tipos de datos",
+  "maintainer": {
+    "name": "mhhtc",
+    "email": "mhhtc@example.com"
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "Ana",
+      "roles": ["admin", "developer"],
+      "active": true,
+      "last_login": "2025-11-25T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "name": "José",
+      "roles": ["tester"],
+      "active": false,
+      "last_login": null
+    }
+  ],
+  "settings": {
+    "theme": "dark",
+    "notifications": {
+      "email": true,
+      "sms": false
+    },
+    "features": [
+      { "name": "featureA", "enabled": true },
+      { "name": "featureB", "enabled": false }
+    ]
+  },
+  "stats": {
+    "users_count": 2,
+    "tasks_completed": 42.5,
+    "ratio": 0.85
+  }
+}
